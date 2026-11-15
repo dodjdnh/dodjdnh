@@ -22,6 +22,8 @@
 
 Open-source contributor focusing on **cloud-native middleware, distributed systems observability, and Go infrastructure** (**OSPP 2026** @ Apache Dubbo). Passionate about building reliable metrics, tracing, and control-plane tooling, while expanding into AI infrastructure.
 
+📫 **Email is the best way to reach me**: [yaojiaangyao@gmail.com](mailto:yaojiaangyao@gmail.com)
+
 ---
 
 ### 🔭 Open Source Contributions
