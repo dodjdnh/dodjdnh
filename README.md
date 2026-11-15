@@ -1,33 +1,62 @@
 <div align="center">
 
-### Alic, `dodjdnh`
-<sup><i>Cloud-Native · Distributed Systems · AI Infra</i></sup>
+### Alic (`dodjdnh`)
+<sup><i>Cloud-Native · Distributed Systems · Observability · AI Infra</i></sup>
 
 <p>
 <samp>
 / <a href="https://heyalic.me">heyalic.me</a>
+/ <a href="https://daily.heyalic.me">blog</a>
 / <a href="https://x.com/YaoAng25663">x</a>
-/ <a href="https://github.com/dodjdnh">github</a>
 / <a href="mailto:yaojiaangyao@gmail.com">email</a> /
 </samp>
 </p>
 
 <p align="center">
-  <img src="https://github.com/dodjdnh/dodjdnh/raw/main/assets/art.png" alt="art" width="200px" />
+  <img src="https://github.com/dodjdnh/dodjdnh/raw/main/assets/art.png" alt="art" width="140px" />
 </p>
 
 </div>
 
 ---
 
-Passionate about art, taking walks, and actively enjoying all things creative and positive. Currently contributing to cloud-native, middleware, and distributed systems—such as [Dubbo Admin](https://github.com/apache/dubbo-admin) and [Dubbo-go](https://github.com/apache/dubbo-go)—while looking forward to expanding my contributions to AI infra.
+Open-source contributor focusing on **cloud-native middleware, distributed systems observability, and Go infrastructure** (**OSPP 2026** @ Apache Dubbo). Passionate about building reliable metrics, tracing, and control-plane tooling, while expanding into AI infrastructure.
 
 ---
 
-### 🔭 Currently contributing to
+### 🔭 Open Source Contributions
 
-| Project | Area | About |
-| --- | --- | --- |
-| [Apache Dubbo Admin](https://github.com/apache/dubbo-admin) | Observability / Governance | The ops and reference implementation for Apache Dubbo governance |
-| [Apache Dubbo-Go](https://github.com/apache/dubbo-go) | Go RPC / microservices | Go implementation of Apache Dubbo for building RPC and microservice systems |
+[![Apache PRs](https://img.shields.io/badge/Apache_Foundation-13_PRs_(11_Merged)-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache)
+[![All Public PRs](https://img.shields.io/badge/All_Public_PRs-View_on_GitHub-181717?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+is%3Apublic)
 
+#### 1. RPC Runtime Metrics & OpenTelemetry — [`apache/dubbo-go`](https://github.com/apache/dubbo-go)
+*Designing accurate, low-overhead RPC telemetry and aligning OpenTelemetry trace/metric semantics in Go.*
+
+| PR | Technical Contribution | Status |
+| :--- | :--- | :---: |
+| [#3805](https://github.com/apache/dubbo-go/pull/3805) | **fix(metrics)**: Record RPC metrics synchronously to prevent event loss under concurrency | `Merged` |
+| [#3784](https://github.com/apache/dubbo-go/pull/3784) | **feat(metrics)**: Add request-scoped RPC network and codec failure metrics | `Merged` |
+| [#3765](https://github.com/apache/dubbo-go/pull/3765) | **fix(metrics)**: Refresh sliding-window metrics on Prometheus scrape collection | `Merged` |
+| [#3724](https://github.com/apache/dubbo-go/pull/3724) | **fix(otel)**: Align RPC Trace `rpc.service` attribute with Metric interface semantics | `Merged` |
+| [#3791](https://github.com/apache/dubbo-go/pull/3791) | **feat(metrics)**: Add opt-in RPC latency histograms with configurable buckets ([samples#1158](https://github.com/apache/dubbo-go-samples/pull/1158)) | `Open` |
+
+#### 2. Cloud-Native Observability & K8s Governance — [`apache/dubbo-admin`](https://github.com/apache/dubbo-admin)
+*Building end-to-end observability across Prometheus, Grafana, Jaeger, Loki/Elasticsearch, and Kubernetes.*
+
+| PR | Technical Contribution | Status |
+| :--- | :--- | :---: |
+| [#1607](https://github.com/apache/dubbo-admin/pull/1607) | **feat(observability)**: Correlate Jaeger distributed traces with Dubbo RPC metrics | `Merged` |
+| [#1591](https://github.com/apache/dubbo-admin/pull/1591) | **feat(metrics)**: Unify `dubbo-go` and Java metrics in shared Grafana dashboards | `Merged` |
+| [#1587](https://github.com/apache/dubbo-admin/pull/1587) | **feat(log)**: Integrate Loki and Elasticsearch log observability into Dubbo Admin | `Merged` |
+| [#1584](https://github.com/apache/dubbo-admin/pull/1584) | **fix(k8s)**: Identify service instance traces accurately via Kubernetes Pod IP | `Merged` |
+| [#1573](https://github.com/apache/dubbo-admin/pull/1573) | **fix(k8s)**: Complete Kubernetes provisioning for observability dashboards & manifests ([#1571](https://github.com/apache/dubbo-admin/pull/1571), [#1569](https://github.com/apache/dubbo-admin/pull/1569)) | `Merged` |
+
+<details>
+<summary><b>📦 Other Notable Contributions & Tooling</b></summary>
+<br>
+
+- **[Waishnav/devspace#43](https://github.com/Waishnav/devspace/pull/43)** — Fix checkout workspace opening for Windows drive roots (`Merged`)
+- **[chuspeeism/dashi-taskboard#178](https://github.com/chuspeeism/dashi-taskboard/pull/178)** — Add project README document view, REST API, and CLI support (`Merged`)
+- **[chuspeeism/dashi-taskboard#74](https://github.com/chuspeeism/dashi-taskboard/pull/74)** — Support task and comment attachment uploads in `taskctl` CLI (`Merged`)
+
+</details>
