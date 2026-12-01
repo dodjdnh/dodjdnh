@@ -39,14 +39,14 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 
 | PR | Technical Contribution | Status |
 | :--- | :--- | :---: |
-| [#3890](https://github.com/apache/dubbo-go/pull/3890) | **fix(loadbalance)**: Persist IWRR scheduling state across selections | `Merged` |
+| [#3784](https://github.com/apache/dubbo-go/pull/3784) | **feat(metrics)**: Add request-scoped RPC network and codec failure metrics | `Merged` |
+| [#3867](https://github.com/apache/dubbo-go/pull/3867) | **feat(observability)**: Unify RPC error attribution across metrics, trace, and triple | `Open` |
+| [#3791](https://github.com/apache/dubbo-go/pull/3791) | **feat(metrics)**: Add opt-in RPC latency histograms with configurable buckets ([samples#1158](https://github.com/apache/dubbo-go-samples/pull/1158)) | `Merged` |
 | [#3838](https://github.com/apache/dubbo-go/pull/3838) | **feat(otel)**: Add consumer logical span and cluster routing/retry diagnostics | `Merged` |
 | [#3805](https://github.com/apache/dubbo-go/pull/3805) | **fix(metrics)**: Record RPC metrics synchronously to prevent event loss under concurrency | `Merged` |
-| [#3791](https://github.com/apache/dubbo-go/pull/3791) | **feat(metrics)**: Add opt-in RPC latency histograms with configurable buckets ([samples#1158](https://github.com/apache/dubbo-go-samples/pull/1158)) | `Merged` |
-| [#3784](https://github.com/apache/dubbo-go/pull/3784) | **feat(metrics)**: Add request-scoped RPC network and codec failure metrics | `Merged` |
 | [#3765](https://github.com/apache/dubbo-go/pull/3765) | **fix(metrics)**: Refresh sliding-window metrics on Prometheus scrape collection | `Merged` |
+| [#3890](https://github.com/apache/dubbo-go/pull/3890) | **fix(loadbalance)**: Persist IWRR scheduling state across selections | `Merged` |
 | [#3724](https://github.com/apache/dubbo-go/pull/3724) | **fix(otel)**: Align RPC Trace `rpc.service` attribute with Metric interface semantics | `Merged` |
-| [#3867](https://github.com/apache/dubbo-go/pull/3867) | **feat(observability)**: Unify RPC error attribution across metrics, trace, and triple | `Open` |
 
 </details>
 
@@ -58,13 +58,13 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 
 | PR | Technical Contribution | Status |
 | :--- | :--- | :---: |
-| [#1607](https://github.com/apache/dubbo-admin/pull/1607) | **feat(observability)**: Correlate Jaeger distributed traces with Dubbo RPC metrics | `Merged` |
-| [#1591](https://github.com/apache/dubbo-admin/pull/1591) | **feat(metrics)**: Unify `dubbo-go` and Java metrics in shared Grafana dashboards | `Merged` |
 | [#1587](https://github.com/apache/dubbo-admin/pull/1587) | **feat(log)**: Integrate Loki and Elasticsearch log observability into Dubbo Admin | `Merged` |
+| [#1652](https://github.com/apache/dubbo-admin/pull/1652) | **test(generic)**: Add isolated Go v3.3.0 provider E2E harness and usage guide | `Open` |
+| [#1655](https://github.com/apache/dubbo-admin/pull/1655) | **fix(console)**: Propagate `timeoutMs` to Dubbo and Triple generic invoke client | `Open` |
+| [#1591](https://github.com/apache/dubbo-admin/pull/1591) | **feat(metrics)**: Unify `dubbo-go` and Java metrics in shared Grafana dashboards | `Merged` |
+| [#1607](https://github.com/apache/dubbo-admin/pull/1607) | **feat(observability)**: Correlate Jaeger distributed traces with Dubbo RPC metrics | `Merged` |
 | [#1584](https://github.com/apache/dubbo-admin/pull/1584) | **fix(k8s)**: Identify service instance traces accurately via Kubernetes Pod IP | `Merged` |
 | [#1573](https://github.com/apache/dubbo-admin/pull/1573) | **fix(k8s)**: Complete Kubernetes provisioning for observability dashboards & manifests ([#1571](https://github.com/apache/dubbo-admin/pull/1571), [#1569](https://github.com/apache/dubbo-admin/pull/1569)) | `Merged` |
-| [#1655](https://github.com/apache/dubbo-admin/pull/1655) | **fix(console)**: Propagate `timeoutMs` to Dubbo and Triple generic invoke client | `Open` |
-| [#1652](https://github.com/apache/dubbo-admin/pull/1652) | **test(generic)**: Add isolated Go v3.3.0 provider E2E harness and usage guide | `Open` |
 
 </details>
 
@@ -85,8 +85,8 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 <summary><b>📦 Other Notable Contributions & Tooling</b></summary>
 <br>
 
-- **[Waishnav/devspace#43](https://github.com/Waishnav/devspace/pull/43)** — Fix checkout workspace opening for Windows drive roots (`Merged`)
 - **[chuspeeism/dashi-taskboard#178](https://github.com/chuspeeism/dashi-taskboard/pull/178)** — Add project README document view, REST API, and CLI support (`Merged`)
 - **[chuspeeism/dashi-taskboard#74](https://github.com/chuspeeism/dashi-taskboard/pull/74)** — Support task and comment attachment uploads in `taskctl` CLI (`Merged`)
+- **[Waishnav/devspace#43](https://github.com/Waishnav/devspace/pull/43)** — Fix checkout workspace opening for Windows drive roots (`Merged`)
 
 </details>
