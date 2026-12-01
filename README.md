@@ -31,8 +31,11 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 [![Apache PRs](https://img.shields.io/badge/Apache_Foundation-20_PRs_(15_Merged)-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache)
 [![All Public PRs](https://img.shields.io/badge/All_Public_PRs-View_on_GitHub-181717?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+is%3Apublic)
 
-#### 1. RPC Runtime, Load Balancing & OpenTelemetry — [`apache/dubbo-go`](https://github.com/apache/dubbo-go)
-*Designing accurate, low-overhead RPC telemetry, load balancing fixes, and aligning OpenTelemetry trace/metric semantics in Go.*
+<details>
+<summary><b>1. RPC Runtime, Load Balancing &amp; OpenTelemetry — <code>apache/dubbo-go</code> (7 Merged, 1 Open)</b></summary>
+<br>
+
+*Designing accurate, low-overhead RPC telemetry, load balancing fixes, and aligning OpenTelemetry trace/metric semantics in [`apache/dubbo-go`](https://github.com/apache/dubbo-go).*
 
 | PR | Technical Contribution | Status |
 | :--- | :--- | :---: |
@@ -45,8 +48,13 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 | [#3724](https://github.com/apache/dubbo-go/pull/3724) | **fix(otel)**: Align RPC Trace `rpc.service` attribute with Metric interface semantics | `Merged` |
 | [#3867](https://github.com/apache/dubbo-go/pull/3867) | **feat(observability)**: Unify RPC error attribution across metrics, trace, and triple | `Open` |
 
-#### 2. Cloud-Native Observability, Console & K8s Governance — [`apache/dubbo-admin`](https://github.com/apache/dubbo-admin)
-*Building end-to-end observability across Prometheus, Grafana, Jaeger, Loki/Elasticsearch, Kubernetes, and generic invocation tooling.*
+</details>
+
+<details>
+<summary><b>2. Cloud-Native Observability, Console &amp; K8s Governance — <code>apache/dubbo-admin</code> (7 Merged, 2 Open)</b></summary>
+<br>
+
+*Building end-to-end observability across Prometheus, Grafana, Jaeger, Loki/Elasticsearch, Kubernetes, and generic invocation tooling in [`apache/dubbo-admin`](https://github.com/apache/dubbo-admin).*
 
 | PR | Technical Contribution | Status |
 | :--- | :--- | :---: |
@@ -58,13 +66,20 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 | [#1655](https://github.com/apache/dubbo-admin/pull/1655) | **fix(console)**: Propagate `timeoutMs` to Dubbo and Triple generic invoke client | `Open` |
 | [#1652](https://github.com/apache/dubbo-admin/pull/1652) | **test(generic)**: Add isolated Go v3.3.0 provider E2E harness and usage guide | `Open` |
 
-#### 3. Distributed Workflow Scheduling — [`apache/dolphinscheduler`](https://github.com/apache/dolphinscheduler)
-*Contributing integration tests and cloud task documentation for Apache DolphinScheduler.*
+</details>
+
+<details>
+<summary><b>3. Distributed Workflow Scheduling — <code>apache/dolphinscheduler</code> (2 Open)</b></summary>
+<br>
+
+*Contributing integration tests and cloud task documentation for [`apache/dolphinscheduler`](https://github.com/apache/dolphinscheduler).*
 
 | PR | Technical Contribution | Status |
 | :--- | :--- | :---: |
 | [#18848](https://github.com/apache/dolphinscheduler/pull/18848) | **test(master)**: Add integration test for first matching Switch branch | `Open` |
 | [#18846](https://github.com/apache/dolphinscheduler/pull/18846) | **docs(emr)**: Document AWS authentication for Amazon EMR tasks | `Open` |
+
+</details>
 
 <details>
 <summary><b>📦 Other Notable Contributions & Tooling</b></summary>
