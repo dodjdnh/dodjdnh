@@ -28,22 +28,25 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 
 ### 🔭 Open Source Contributions
 
-[![Apache PRs](https://img.shields.io/badge/Apache_Foundation-13_PRs_(11_Merged)-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache)
+[![Apache PRs](https://img.shields.io/badge/Apache_Foundation-20_PRs_(15_Merged)-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache)
 [![All Public PRs](https://img.shields.io/badge/All_Public_PRs-View_on_GitHub-181717?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+is%3Apublic)
 
-#### 1. RPC Runtime Metrics & OpenTelemetry — [`apache/dubbo-go`](https://github.com/apache/dubbo-go)
-*Designing accurate, low-overhead RPC telemetry and aligning OpenTelemetry trace/metric semantics in Go.*
+#### 1. RPC Runtime, Load Balancing & OpenTelemetry — [`apache/dubbo-go`](https://github.com/apache/dubbo-go)
+*Designing accurate, low-overhead RPC telemetry, load balancing fixes, and aligning OpenTelemetry trace/metric semantics in Go.*
 
 | PR | Technical Contribution | Status |
 | :--- | :--- | :---: |
+| [#3890](https://github.com/apache/dubbo-go/pull/3890) | **fix(loadbalance)**: Persist IWRR scheduling state across selections | `Merged` |
+| [#3838](https://github.com/apache/dubbo-go/pull/3838) | **feat(otel)**: Add consumer logical span and cluster routing/retry diagnostics | `Merged` |
 | [#3805](https://github.com/apache/dubbo-go/pull/3805) | **fix(metrics)**: Record RPC metrics synchronously to prevent event loss under concurrency | `Merged` |
+| [#3791](https://github.com/apache/dubbo-go/pull/3791) | **feat(metrics)**: Add opt-in RPC latency histograms with configurable buckets ([samples#1158](https://github.com/apache/dubbo-go-samples/pull/1158)) | `Merged` |
 | [#3784](https://github.com/apache/dubbo-go/pull/3784) | **feat(metrics)**: Add request-scoped RPC network and codec failure metrics | `Merged` |
 | [#3765](https://github.com/apache/dubbo-go/pull/3765) | **fix(metrics)**: Refresh sliding-window metrics on Prometheus scrape collection | `Merged` |
 | [#3724](https://github.com/apache/dubbo-go/pull/3724) | **fix(otel)**: Align RPC Trace `rpc.service` attribute with Metric interface semantics | `Merged` |
-| [#3791](https://github.com/apache/dubbo-go/pull/3791) | **feat(metrics)**: Add opt-in RPC latency histograms with configurable buckets ([samples#1158](https://github.com/apache/dubbo-go-samples/pull/1158)) | `Open` |
+| [#3867](https://github.com/apache/dubbo-go/pull/3867) | **feat(observability)**: Unify RPC error attribution across metrics, trace, and triple | `Open` |
 
-#### 2. Cloud-Native Observability & K8s Governance — [`apache/dubbo-admin`](https://github.com/apache/dubbo-admin)
-*Building end-to-end observability across Prometheus, Grafana, Jaeger, Loki/Elasticsearch, and Kubernetes.*
+#### 2. Cloud-Native Observability, Console & K8s Governance — [`apache/dubbo-admin`](https://github.com/apache/dubbo-admin)
+*Building end-to-end observability across Prometheus, Grafana, Jaeger, Loki/Elasticsearch, Kubernetes, and generic invocation tooling.*
 
 | PR | Technical Contribution | Status |
 | :--- | :--- | :---: |
@@ -52,6 +55,16 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 | [#1587](https://github.com/apache/dubbo-admin/pull/1587) | **feat(log)**: Integrate Loki and Elasticsearch log observability into Dubbo Admin | `Merged` |
 | [#1584](https://github.com/apache/dubbo-admin/pull/1584) | **fix(k8s)**: Identify service instance traces accurately via Kubernetes Pod IP | `Merged` |
 | [#1573](https://github.com/apache/dubbo-admin/pull/1573) | **fix(k8s)**: Complete Kubernetes provisioning for observability dashboards & manifests ([#1571](https://github.com/apache/dubbo-admin/pull/1571), [#1569](https://github.com/apache/dubbo-admin/pull/1569)) | `Merged` |
+| [#1655](https://github.com/apache/dubbo-admin/pull/1655) | **fix(console)**: Propagate `timeoutMs` to Dubbo and Triple generic invoke client | `Open` |
+| [#1652](https://github.com/apache/dubbo-admin/pull/1652) | **test(generic)**: Add isolated Go v3.3.0 provider E2E harness and usage guide | `Open` |
+
+#### 3. Distributed Workflow Scheduling — [`apache/dolphinscheduler`](https://github.com/apache/dolphinscheduler)
+*Contributing integration tests and cloud task documentation for Apache DolphinScheduler.*
+
+| PR | Technical Contribution | Status |
+| :--- | :--- | :---: |
+| [#18848](https://github.com/apache/dolphinscheduler/pull/18848) | **test(master)**: Add integration test for first matching Switch branch | `Open` |
+| [#18846](https://github.com/apache/dolphinscheduler/pull/18846) | **docs(emr)**: Document AWS authentication for Amazon EMR tasks | `Open` |
 
 <details>
 <summary><b>📦 Other Notable Contributions & Tooling</b></summary>
