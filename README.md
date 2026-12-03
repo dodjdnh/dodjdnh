@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/dodjdnh/dodjdnh/raw/main/assets/art.png" alt="art" width="140px" />
+  <img src="https://github.com/dodjdnh/dodjdnh/raw/main/assets/art.gif" alt="art" width="140px" />
 </p>
 
 </div>
