@@ -28,7 +28,7 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 
 ### 🔭 Open Source Contributions
 
-[![Apache PRs](https://img.shields.io/badge/Apache_Foundation-20_PRs_(15_Merged)-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache)
+[![Apache PRs](https://img.shields.io/badge/Apache_Foundation-20_PRs_(17_Merged)-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache)
 [![All Public PRs](https://img.shields.io/badge/All_Public_PRs-View_on_GitHub-181717?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+is%3Apublic)
 
 <details>
@@ -69,15 +69,15 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 </details>
 
 <details>
-<summary><b>3. Distributed Workflow Scheduling — <code>apache/dolphinscheduler</code> (2 Open)</b></summary>
+<summary><b>3. Distributed Workflow Scheduling — <code>apache/dolphinscheduler</code> (2 Merged)</b></summary>
 <br>
 
 *Contributing integration tests and cloud task documentation for [`apache/dolphinscheduler`](https://github.com/apache/dolphinscheduler).*
 
 | PR | Technical Contribution | Status |
 | :--- | :--- | :---: |
-| [#18848](https://github.com/apache/dolphinscheduler/pull/18848) | **test(master)**: Add integration test for first matching Switch branch | `Open` |
-| [#18846](https://github.com/apache/dolphinscheduler/pull/18846) | **docs(emr)**: Document AWS authentication for Amazon EMR tasks | `Open` |
+| [#18848](https://github.com/apache/dolphinscheduler/pull/18848) | **test(master)**: Add integration test for first matching Switch branch | `Merged` |
+| [#18846](https://github.com/apache/dolphinscheduler/pull/18846) | **docs(emr)**: Document AWS authentication for Amazon EMR tasks | `Merged` |
 
 </details>
 
