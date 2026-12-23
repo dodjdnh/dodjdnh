@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="./assets/art.gif">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/alic-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/alic-light.webp">
+      <img src="./assets/alic-light.webp" width="100%" alt="Alic’s orange-headed figure in a suit by a mountain lake">
+    </picture>
+  </a>
+</p>
+
 <div align="center">
 
 ### Alic (`dodjdnh`)
@@ -9,10 +19,6 @@
 / <a href="https://daily.heyalic.me">blog</a>
 / <a href="mailto:yaojiaangyao@gmail.com">email</a> /
 </samp>
-</p>
-
-<p align="center">
-  <img src="https://github.com/dodjdnh/dodjdnh/raw/main/assets/art.gif" alt="art" width="140px" />
 </p>
 
 </div>
