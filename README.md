@@ -1,11 +1,5 @@
 <p align="center">
-  <a href="./assets/art.gif">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/alic-dark.webp">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/alic-light.webp">
-      <img src="./assets/alic-light.webp" width="100%" alt="Alic’s orange-headed figure in a suit by a mountain lake">
-    </picture>
-  </a>
+  <img src="./assets/peony-breeze.webp" width="100%" alt="Peony breeze animated banner">
 </p>
 
 <div align="center">
