@@ -18,10 +18,15 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 
 ## Open Source Contributions
 
-[**44 Apache PRs**](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache) · 30 merged · [All public PRs](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+is%3Apublic)
+[**54 Apache PRs**](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache) · 36 merged · 18 open · [All public PRs](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+is%3Apublic)
 
 <details>
-<summary><img src="./assets/sunrise.png" width="34" align="middle" alt=""> <b>Dubbo Go</b> &nbsp;<sub>10&nbsp;merged&nbsp;·&nbsp;3&nbsp;open</sub></summary>
+<summary><b>View by project</b> &nbsp;<sub>Dubbo Go · Dubbo Admin · DolphinScheduler · BanyanDB · Seata Go · Other</sub></summary>
+
+<br>
+
+<details>
+<summary><img src="./assets/sunrise.png" width="34" align="middle" alt=""> <b>Dubbo Go</b> &nbsp;<sub>11&nbsp;merged&nbsp;·&nbsp;3&nbsp;open</sub></summary>
 
 **RPC Runtime, Load Balancing & OpenTelemetry**
 
@@ -29,58 +34,64 @@ Designing accurate, low-overhead RPC telemetry, cluster/directory reliability fi
 
 #### Merged
 
-- [#3867](https://github.com/apache/dubbo-go/pull/3867)  **feat(observability)**: Unify RPC error attribution across metrics, trace, and triple
-- [#3784](https://github.com/apache/dubbo-go/pull/3784)  **feat(metrics)**: Add request-scoped RPC network and codec failure metrics
-- [#3791](https://github.com/apache/dubbo-go/pull/3791)  **feat(metrics)**: Add opt-in RPC latency histograms with configurable buckets ([samples#1158](https://github.com/apache/dubbo-go-samples/pull/1158))
-- [#3838](https://github.com/apache/dubbo-go/pull/3838)  **feat(otel)**: Add consumer logical span and cluster routing/retry diagnostics
+- [#3980](https://github.com/apache/dubbo-go/pull/3980)  **fix(cluster)**: Honor context cancellation and first-success semantics in forking
 - [#3949](https://github.com/apache/dubbo-go/pull/3949)  **fix(cluster)**: Honor context cancellation in broadcast
 - [#3928](https://github.com/apache/dubbo-go/pull/3928)  **fix(protocol)**: Update RPC status max elapsed atomically
 - [#3890](https://github.com/apache/dubbo-go/pull/3890)  **fix(loadbalance)**: Persist IWRR scheduling state across selections
+- [#3867](https://github.com/apache/dubbo-go/pull/3867)  **feat(observability)**: Unify RPC error attribution across metrics, trace, and triple
+- [#3838](https://github.com/apache/dubbo-go/pull/3838)  **feat(otel)**: Add consumer logical span and cluster routing/retry diagnostics
 - [#3805](https://github.com/apache/dubbo-go/pull/3805)  **fix(metrics)**: Record RPC metrics synchronously to prevent event loss under concurrency
+- [#3791](https://github.com/apache/dubbo-go/pull/3791)  **feat(metrics)**: Add opt-in RPC latency histograms with configurable buckets ([samples#1158](https://github.com/apache/dubbo-go-samples/pull/1158))
+- [#3784](https://github.com/apache/dubbo-go/pull/3784)  **feat(metrics)**: Add request-scoped RPC network and codec failure metrics
 - [#3765](https://github.com/apache/dubbo-go/pull/3765)  **fix(metrics)**: Refresh sliding-window metrics on Prometheus scrape collection
 - [#3724](https://github.com/apache/dubbo-go/pull/3724)  **fix(otel)**: Align RPC Trace `rpc.service` attribute with Metric interface semantics
 
 #### Open
 
-- [#3980](https://github.com/apache/dubbo-go/pull/3980)  **fix(cluster)**: Honor context cancellation and first-success semantics in forking
+- [#4029](https://github.com/apache/dubbo-go/pull/4029)  **fix(cluster)**: Stop failover retries on canceled contexts and non-retryable errors
 - [#3953](https://github.com/apache/dubbo-go/pull/3953)  **fix(directory)**: Tie RPC status cleanup to invoker and call lifetimes
 - [#3922](https://github.com/apache/dubbo-go/pull/3922)  **fix(cluster)**: Stop marking invoked invokers unhealthy and spawning per-call blacklist goroutines
 
 </details>
 
 <details>
-<summary><img src="./assets/peaks.png" width="34" align="middle" alt=""> <b>Dubbo Admin</b> &nbsp;<sub>9&nbsp;merged&nbsp;·&nbsp;2&nbsp;open</sub></summary>
+<summary><img src="./assets/peaks.png" width="34" align="middle" alt=""> <b>Dubbo Admin</b> &nbsp;<sub>10&nbsp;merged&nbsp;·&nbsp;5&nbsp;open</sub></summary>
 
 **Cloud-Native Observability, Console & K8s Governance**
 
-Building end-to-end observability across Prometheus, Grafana, Jaeger, Loki/Elasticsearch, Kubernetes, multi-replica storage HA, and generic invocation tooling in [`apache/dubbo-admin`](https://github.com/apache/dubbo-admin).
+Building end-to-end observability across Prometheus, Grafana, Jaeger, Loki/Elasticsearch, Kubernetes, multi-replica storage HA, operation audit, OAuth2 session HA, and generic invocation tooling in [`apache/dubbo-admin`](https://github.com/apache/dubbo-admin).
 
 #### Merged
 
+- [#1698](https://github.com/apache/dubbo-admin/pull/1698)  **feat(store)**: Harden GormStore for multi-replica HA, queries, and pool config
 - [#1655](https://github.com/apache/dubbo-admin/pull/1655)  **fix(console)**: Propagate `timeoutMs` to Dubbo and Triple generic invoke client
 - [#1652](https://github.com/apache/dubbo-admin/pull/1652)  **test(generic)**: Add isolated Go v3.3.0 provider E2E harness and usage guide
-- [#1587](https://github.com/apache/dubbo-admin/pull/1587)  **feat(log)**: Integrate Loki and Elasticsearch log observability into Dubbo Admin
-- [#1591](https://github.com/apache/dubbo-admin/pull/1591)  **feat(metrics)**: Unify `dubbo-go` and Java metrics in shared Grafana dashboards
 - [#1607](https://github.com/apache/dubbo-admin/pull/1607)  **feat(observability)**: Correlate Jaeger distributed traces with Dubbo RPC metrics
+- [#1591](https://github.com/apache/dubbo-admin/pull/1591)  **feat(metrics)**: Unify `dubbo-go` and Java metrics in shared Grafana dashboards
+- [#1587](https://github.com/apache/dubbo-admin/pull/1587)  **feat(log)**: Integrate Loki and Elasticsearch log observability into Dubbo Admin
 - [#1584](https://github.com/apache/dubbo-admin/pull/1584)  **fix(k8s)**: Identify service instance traces accurately via Kubernetes Pod IP
 - [#1573](https://github.com/apache/dubbo-admin/pull/1573)  **fix(k8s)**: Complete Kubernetes provisioning for observability dashboards & manifests ([#1571](https://github.com/apache/dubbo-admin/pull/1571), [#1569](https://github.com/apache/dubbo-admin/pull/1569))
 
 #### Open
 
-- [#1698](https://github.com/apache/dubbo-admin/pull/1698)  **feat(store)**: Harden GormStore for multi-replica HA, queries, and pool config
+- [#1715](https://github.com/apache/dubbo-admin/pull/1715)  **feat(ui)**: Always show GitHub and Google OAuth entries on login page
+- [#1714](https://github.com/apache/dubbo-admin/pull/1714)  **feat(ui)**: Add operation audit log query and detail drawer
+- [#1711](https://github.com/apache/dubbo-admin/pull/1711)  **feat(audit)**: Add unified operation audit foundation and instrument write endpoints
+- [#1707](https://github.com/apache/dubbo-admin/pull/1707)  **feat(auth)**: Make OAuth2 transactions and server-side sessions multi-replica safe
 - [#1697](https://github.com/apache/dubbo-admin/pull/1697)  **feat(diagnostics)**: Gate pprof behind config and implement real health probes
 
 </details>
 
 <details>
-<summary><img src="./assets/lake.png" width="34" align="middle" alt=""> <b>DolphinScheduler</b> &nbsp;<sub>6&nbsp;merged&nbsp;·&nbsp;4&nbsp;open</sub></summary>
+<summary><img src="./assets/lake.png" width="34" align="middle" alt=""> <b>DolphinScheduler</b> &nbsp;<sub>7&nbsp;merged&nbsp;·&nbsp;5&nbsp;open</sub></summary>
 
 **Distributed Workflow Scheduling**
 
-Contributing typed API response refactoring, master integration tests, and cloud task documentation for [`apache/dolphinscheduler`](https://github.com/apache/dolphinscheduler).
+Contributing typed API response refactoring, status code migration, master integration tests, and cloud task documentation for [`apache/dolphinscheduler`](https://github.com/apache/dolphinscheduler).
 
 #### Merged
 
+- [#18904](https://github.com/apache/dolphinscheduler/pull/18904)  **refactor(api)**: Specify generic Result types for read controller endpoints
 - [#18900](https://github.com/apache/dolphinscheduler/pull/18900)  **refactor(api)**: Refactor environment, worker group, and K8s namespace read endpoints to typed service responses
 - [#18883](https://github.com/apache/dolphinscheduler/pull/18883)  **refactor(api)**: Refactor project parameter and preference read endpoints to typed service responses
 - [#18882](https://github.com/apache/dolphinscheduler/pull/18882)  **refactor(api)**: Refactor user and logger read endpoints to typed service responses
@@ -90,22 +101,26 @@ Contributing typed API response refactoring, master integration tests, and cloud
 
 #### Open
 
+- [#19011](https://github.com/apache/dolphinscheduler/pull/19011)  **refactor(api)**: Migrate Result and Status codes from Integer to String
+- [#18984](https://github.com/apache/dolphinscheduler/pull/18984)  **refactor(api)**: Introduce ApiStatus interface and split TenantStatus from Status
 - [#18932](https://github.com/apache/dolphinscheduler/pull/18932)  **refactor(api)**: Replace Map read responses with typed DTO/VO for sub-workflow and lineage endpoints
-- [#18904](https://github.com/apache/dolphinscheduler/pull/18904)  **refactor(api)**: Specify generic Result types for read controller endpoints
 - [#18903](https://github.com/apache/dolphinscheduler/pull/18903)  **refactor(api)**: Refactor workflow/task definition version and task instance paging endpoints to typed service responses
 - [#18896](https://github.com/apache/dolphinscheduler/pull/18896)  **refactor(api)**: Refactor project detail and paging read endpoints to typed service responses
 
 </details>
 
 <details>
-<summary><img src="./assets/aurora.png" width="34" align="middle" alt=""> <b>BanyanDB</b> &nbsp;<sub>4&nbsp;merged&nbsp;·&nbsp;2&nbsp;open</sub></summary>
+<summary><img src="./assets/aurora.png" width="34" align="middle" alt=""> <b>BanyanDB</b> &nbsp;<sub>7&nbsp;merged&nbsp;·&nbsp;1&nbsp;open</sub></summary>
 
 **SkyWalking BanyanDB · Distributed Observability Database**
 
-Improving BydbQL planner/validator correctness, MCP query safety, liaison startup safety, and multi-group query resource lifecycle in [`apache/skywalking-banyandb`](https://github.com/apache/skywalking-banyandb).
+Improving BydbQL planner/validator correctness, Measure QL scalar function design & pipeline, MCP query safety, liaison startup safety, and multi-group query resource lifecycle in [`apache/skywalking-banyandb`](https://github.com/apache/skywalking-banyandb).
 
 #### Merged
 
+- [#1570](https://github.com/apache/skywalking-banyandb/pull/1570)  **docs(design)**: Add Measure QL Catalog C1 scalar functions design
+- [#1552](https://github.com/apache/skywalking-banyandb/pull/1552)  **fix(bydbctl)**: Allow Measure field filters and scalar ORDER BY in planner
+- [#1551](https://github.com/apache/skywalking-banyandb/pull/1551)  **fix(mcp)**: Ignore statement and comment markers inside quoted BydbQL literals
 - [#1541](https://github.com/apache/skywalking-banyandb/pull/1541)  **fix(bydbctl)**: Align SemanticValidator with Measure QL Core SQL
 - [#1540](https://github.com/apache/skywalking-banyandb/pull/1540)  **fix(bydbctl)**: Decide BydbQL read-only status from parsed AST
 - [#1529](https://github.com/apache/skywalking-banyandb/pull/1529)  **fix(liaison)**: Prevent gRPC Serve panic on reloader startup failure
@@ -113,20 +128,20 @@ Improving BydbQL planner/validator correctness, MCP query safety, liaison startu
 
 #### Open
 
-- [#1552](https://github.com/apache/skywalking-banyandb/pull/1552)  **fix(bydbctl)**: Allow Measure field filters and scalar ORDER BY in planner
-- [#1551](https://github.com/apache/skywalking-banyandb/pull/1551)  **fix(mcp)**: Ignore statement and comment markers inside quoted BydbQL literals
+- [#1593](https://github.com/apache/skywalking-banyandb/pull/1593)  **feat(ql)**: Add Measure QL scalar function registry and generic call pipeline
 
 </details>
 
 <details>
-<summary><img src="./assets/moon.png" width="34" align="middle" alt=""> <b>Seata Go</b> &nbsp;<sub>3&nbsp;open</sub></summary>
+<summary><img src="./assets/moon.png" width="34" align="middle" alt=""> <b>Seata Go</b> &nbsp;<sub>4&nbsp;open</sub></summary>
 
 **Distributed Transactions**
 
-Hardening TCC, XA, and Saga transaction reliability, concurrency safety, and error handling in [`apache/incubator-seata-go`](https://github.com/apache/incubator-seata-go).
+Hardening TCC, XA, and Saga transaction reliability, concurrency safety, benchmarking, and error handling in [`apache/incubator-seata-go`](https://github.com/apache/incubator-seata-go).
 
 #### Open
 
+- [#1275](https://github.com/apache/incubator-seata-go/pull/1275)  **test(saga)**: Add reproducible in-memory Saga throughput benchmark
 - [#1273](https://github.com/apache/incubator-seata-go/pull/1273)  **fix(tcc)**: Guard parameter reflection panics and set default resource group id
 - [#1271](https://github.com/apache/incubator-seata-go/pull/1271)  **fix(xa)**: Classify PostgreSQL missing prepared transactions and guard driver assertions
 - [#1270](https://github.com/apache/incubator-seata-go/pull/1270)  **fix(saga)**: Synchronize state machine repository access and return registration errors
@@ -141,5 +156,7 @@ Hardening TCC, XA, and Saga transaction reliability, concurrency safety, and err
 - **[chuspeeism/dashi-taskboard#178](https://github.com/chuspeeism/dashi-taskboard/pull/178)** — Add project README document view, REST API, and CLI support (`Merged`)
 - **[chuspeeism/dashi-taskboard#74](https://github.com/chuspeeism/dashi-taskboard/pull/74)** — Support task and comment attachment uploads in `taskctl` CLI (`Merged`)
 - **[Waishnav/devspace#43](https://github.com/Waishnav/devspace/pull/43)** — Fix checkout workspace opening for Windows drive roots (`Merged`)
+
+</details>
 
 </details>
