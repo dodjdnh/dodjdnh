@@ -6,13 +6,13 @@
 
 ### Alic · `dodjdnh`
 
-Cloud-Native · Distributed Systems · Observability · AI Infra
+Cloud-Native · Distributed Systems · AI for Water Resources · AI Infra
 
 [heyalic.me](https://heyalic.me) &nbsp;·&nbsp; [Blog](https://daily.heyalic.me) &nbsp;·&nbsp; [Email](mailto:yaojiaangyao@gmail.com)
 
 </div>
 
-Open-source contributor focusing on **cloud-native middleware, distributed systems observability, and Go infrastructure** (**OSPP 2026** @ Apache Dubbo). Passionate about building reliable metrics, tracing, and control-plane tooling, while expanding into AI infrastructure.
+Open-source contributor focusing on **cloud-native middleware, distributed systems observability, and Go infrastructure** (**OSPP 2026** @ Apache Dubbo), and actively preparing for **LFX**, **GSoC**, and **OSPP**. Beyond cloud-native open source, I work on **AI for Water Resources** with multiple papers under review at top-tier journals, while exploring opportunities in **Embodied AI** and **inference optimization**.
 
 📫 **Email is the best way to reach me**: [yaojiaangyao@gmail.com](mailto:yaojiaangyao@gmail.com)
 
