@@ -18,7 +18,7 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 
 ## Open Source Contributions
 
-[**54 Apache PRs**](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache) · 36 merged · 18 open · [All public PRs](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+is%3Apublic)
+[**62 Apache PRs**](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+org%3Aapache) · 47 merged · 15 open · [All public PRs](https://github.com/pulls?q=is%3Apr+author%3Adodjdnh+is%3Apublic)
 
 <details>
 <summary><b>View by project</b> &nbsp;<sub>Dubbo Go · Dubbo Admin · DolphinScheduler · BanyanDB · Seata Go · Other</sub></summary>
@@ -26,7 +26,7 @@ Open-source contributor focusing on **cloud-native middleware, distributed syste
 <br>
 
 <details>
-<summary><img src="./assets/sunrise.png" width="34" align="middle" alt=""> <b>Dubbo Go</b> &nbsp;<sub>11&nbsp;merged&nbsp;·&nbsp;3&nbsp;open</sub></summary>
+<summary><img src="./assets/sunrise.png" width="34" align="middle" alt=""> <b>Dubbo Go</b> &nbsp;<sub>13&nbsp;merged&nbsp;·&nbsp;2&nbsp;open</sub></summary>
 
 **RPC Runtime, Load Balancing & OpenTelemetry**
 
@@ -35,8 +35,10 @@ Designing accurate, low-overhead RPC telemetry, cluster/directory reliability fi
 #### Merged
 
 - [#3980](https://github.com/apache/dubbo-go/pull/3980)  **fix(cluster)**: Honor context cancellation and first-success semantics in forking
+- [#3953](https://github.com/apache/dubbo-go/pull/3953)  **fix(directory)**: Tie RPC status cleanup to invoker and call lifetimes
 - [#3949](https://github.com/apache/dubbo-go/pull/3949)  **fix(cluster)**: Honor context cancellation in broadcast
 - [#3928](https://github.com/apache/dubbo-go/pull/3928)  **fix(protocol)**: Update RPC status max elapsed atomically
+- [#3922](https://github.com/apache/dubbo-go/pull/3922)  **fix(cluster)**: Stop marking invoked invokers unhealthy and spawning per-call blacklist goroutines
 - [#3890](https://github.com/apache/dubbo-go/pull/3890)  **fix(loadbalance)**: Persist IWRR scheduling state across selections
 - [#3867](https://github.com/apache/dubbo-go/pull/3867)  **feat(observability)**: Unify RPC error attribution across metrics, trace, and triple
 - [#3838](https://github.com/apache/dubbo-go/pull/3838)  **feat(otel)**: Add consumer logical span and cluster routing/retry diagnostics
@@ -48,9 +50,8 @@ Designing accurate, low-overhead RPC telemetry, cluster/directory reliability fi
 
 #### Open
 
+- [#4084](https://github.com/apache/dubbo-go/pull/4084)  **feat(cluster)**: Skip blacklisted invokers during cluster selection
 - [#4029](https://github.com/apache/dubbo-go/pull/4029)  **fix(cluster)**: Stop failover retries on canceled contexts and non-retryable errors
-- [#3953](https://github.com/apache/dubbo-go/pull/3953)  **fix(directory)**: Tie RPC status cleanup to invoker and call lifetimes
-- [#3922](https://github.com/apache/dubbo-go/pull/3922)  **fix(cluster)**: Stop marking invoked invokers unhealthy and spawning per-call blacklist goroutines
 
 </details>
 
@@ -83,7 +84,7 @@ Building end-to-end observability across Prometheus, Grafana, Jaeger, Loki/Elast
 </details>
 
 <details>
-<summary><img src="./assets/lake.png" width="34" align="middle" alt=""> <b>DolphinScheduler</b> &nbsp;<sub>7&nbsp;merged&nbsp;·&nbsp;5&nbsp;open</sub></summary>
+<summary><img src="./assets/lake.png" width="34" align="middle" alt=""> <b>DolphinScheduler</b> &nbsp;<sub>10&nbsp;merged&nbsp;·&nbsp;3&nbsp;open</sub></summary>
 
 **Distributed Workflow Scheduling**
 
@@ -91,8 +92,11 @@ Contributing typed API response refactoring, status code migration, master integ
 
 #### Merged
 
+- [#19011](https://github.com/apache/dolphinscheduler/pull/19011)  **refactor(api)**: Migrate Result and Status codes from Integer to String
 - [#18904](https://github.com/apache/dolphinscheduler/pull/18904)  **refactor(api)**: Specify generic Result types for read controller endpoints
+- [#18903](https://github.com/apache/dolphinscheduler/pull/18903)  **refactor(api)**: Refactor workflow/task definition version and task instance paging endpoints to typed service responses
 - [#18900](https://github.com/apache/dolphinscheduler/pull/18900)  **refactor(api)**: Refactor environment, worker group, and K8s namespace read endpoints to typed service responses
+- [#18896](https://github.com/apache/dolphinscheduler/pull/18896)  **refactor(api)**: Refactor project detail and paging read endpoints to typed service responses
 - [#18883](https://github.com/apache/dolphinscheduler/pull/18883)  **refactor(api)**: Refactor project parameter and preference read endpoints to typed service responses
 - [#18882](https://github.com/apache/dolphinscheduler/pull/18882)  **refactor(api)**: Refactor user and logger read endpoints to typed service responses
 - [#18880](https://github.com/apache/dolphinscheduler/pull/18880)  **refactor(api)**: Refactor paginated workflow instance and schedule read endpoints to typed service responses
@@ -101,16 +105,14 @@ Contributing typed API response refactoring, status code migration, master integ
 
 #### Open
 
-- [#19011](https://github.com/apache/dolphinscheduler/pull/19011)  **refactor(api)**: Migrate Result and Status codes from Integer to String
+- [#19049](https://github.com/apache/dolphinscheduler/pull/19049)  **refactor(api)**: Refactor project list read endpoints to typed service responses
 - [#18984](https://github.com/apache/dolphinscheduler/pull/18984)  **refactor(api)**: Introduce ApiStatus interface and split TenantStatus from Status
 - [#18932](https://github.com/apache/dolphinscheduler/pull/18932)  **refactor(api)**: Replace Map read responses with typed DTO/VO for sub-workflow and lineage endpoints
-- [#18903](https://github.com/apache/dolphinscheduler/pull/18903)  **refactor(api)**: Refactor workflow/task definition version and task instance paging endpoints to typed service responses
-- [#18896](https://github.com/apache/dolphinscheduler/pull/18896)  **refactor(api)**: Refactor project detail and paging read endpoints to typed service responses
 
 </details>
 
 <details>
-<summary><img src="./assets/aurora.png" width="34" align="middle" alt=""> <b>BanyanDB</b> &nbsp;<sub>7&nbsp;merged&nbsp;·&nbsp;1&nbsp;open</sub></summary>
+<summary><img src="./assets/aurora.png" width="34" align="middle" alt=""> <b>BanyanDB</b> &nbsp;<sub>13&nbsp;merged&nbsp;·&nbsp;1&nbsp;open</sub></summary>
 
 **SkyWalking BanyanDB · Distributed Observability Database**
 
@@ -118,6 +120,12 @@ Improving BydbQL planner/validator correctness, Measure QL scalar function desig
 
 #### Merged
 
+- [#1668](https://github.com/apache/skywalking-banyandb/pull/1668)  **fix(bydbctl)**: Ignore semicolons inside quoted BydbQL candidate literals
+- [#1651](https://github.com/apache/skywalking-banyandb/pull/1651)  **feat(ql)**: Add Measure QL date/time scalar functions
+- [#1646](https://github.com/apache/skywalking-banyandb/pull/1646)  **feat(ql)**: Add Measure QL string scalar functions
+- [#1642](https://github.com/apache/skywalking-banyandb/pull/1642)  **feat(ql)**: Add Measure QL math scalar functions
+- [#1615](https://github.com/apache/skywalking-banyandb/pull/1615)  **fix(bydbctl)**: Check TIME and LIMIT clauses from parsed AST
+- [#1593](https://github.com/apache/skywalking-banyandb/pull/1593)  **feat(ql)**: Add Measure QL scalar function registry and generic call pipeline
 - [#1570](https://github.com/apache/skywalking-banyandb/pull/1570)  **docs(design)**: Add Measure QL Catalog C1 scalar functions design
 - [#1552](https://github.com/apache/skywalking-banyandb/pull/1552)  **fix(bydbctl)**: Allow Measure field filters and scalar ORDER BY in planner
 - [#1551](https://github.com/apache/skywalking-banyandb/pull/1551)  **fix(mcp)**: Ignore statement and comment markers inside quoted BydbQL literals
@@ -128,7 +136,7 @@ Improving BydbQL planner/validator correctness, Measure QL scalar function desig
 
 #### Open
 
-- [#1593](https://github.com/apache/skywalking-banyandb/pull/1593)  **feat(ql)**: Add Measure QL scalar function registry and generic call pipeline
+- [#1676](https://github.com/apache/skywalking-banyandb/pull/1676)  **docs(ql)**: Align docs, bydbctl, MCP, and integration tests with Measure QL scalar functions
 
 </details>
 
@@ -149,10 +157,11 @@ Hardening TCC, XA, and Saga transaction reliability, concurrency safety, benchma
 </details>
 
 <details>
-<summary><img src="./assets/cabin.png" width="34" align="middle" alt=""> <b>Other contributions</b> &nbsp;<sub>3&nbsp;merged</sub></summary>
+<summary><img src="./assets/cabin.png" width="34" align="middle" alt=""> <b>Other contributions</b> &nbsp;<sub>4&nbsp;merged</sub></summary>
 
 **Other Notable Contributions & Tooling**
 
+- **[DanMo661/xuexitong-cli#10](https://github.com/DanMo661/xuexitong-cli/pull/10)** — Filter peer-review entries and paginate worklist (`Merged`)
 - **[chuspeeism/dashi-taskboard#178](https://github.com/chuspeeism/dashi-taskboard/pull/178)** — Add project README document view, REST API, and CLI support (`Merged`)
 - **[chuspeeism/dashi-taskboard#74](https://github.com/chuspeeism/dashi-taskboard/pull/74)** — Support task and comment attachment uploads in `taskctl` CLI (`Merged`)
 - **[Waishnav/devspace#43](https://github.com/Waishnav/devspace/pull/43)** — Fix checkout workspace opening for Windows drive roots (`Merged`)
